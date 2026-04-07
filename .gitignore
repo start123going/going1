@@ -1,0 +1,15 @@
+.vscode
+__pycache__
+*.ipynb
+
+configs/automaton/ablate-fedrise/*
+auto-scripts/*
+weights/*
+hypothes*
+data
+*/data/*
+todo*
+temp*
+!README.md
+!readme.md
+PLOTS

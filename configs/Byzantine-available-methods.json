@@ -1,0 +1,139 @@
+{ "BYZANTINE_METHODS": [
+
+    {
+    "byztn_clients": [],
+    "byztn_method" : "AffineζAttack",
+    "scale":-1
+    },
+
+    {
+    "byztn_clients": [],
+    "byztn_method" : "FangCraftedζAttack",
+    "lambda":0.1
+    },
+
+    {
+    "byztn_clients": [],
+    "byztn_method" : "ALIEζAttack",
+    "z_max": 1
+    },
+
+    {
+    "byztn_clients": [],
+    "byztn_method" : "XieIPMζAttack",
+    "epsilon": 1.3
+    },
+
+    {
+    "byztn_clients": [],
+    "byztn_method" : "MimicζAttack",
+    "warmup_steps": 5
+    },
+
+    {
+    "byztn_clients": [],
+    "byztn_method" : "OzfaturaROPζAttack",
+    "pi_angle": 90 ,
+    "rho_reloc": 0.5 ,
+    "lambda_refwt": 0.5,
+    "z_max":1
+    },
+
+    {
+    "byztn_clients": [],
+    "byztn_method" : "LabelFlipζAttack"
+    }
+],
+
+
+"DEFENSE_METHODS": [
+
+
+    {
+        "defense_method" : "NoGuardΞByzantine",
+        "1_defense_method" : "NoGuardΞByzantineDecopl"
+    },
+
+    {
+        "defense_method" : "KrumΞByzantine",
+        "multikrum_m"    : 1,
+        "num_assumed_byz": 2
+    },
+
+    {
+        "defense_method" : "CopodDosΞByzantine"
+    },
+
+    {
+        "defense_method" : "CoordinateWiseCentralityΞByzantine",
+        "approach"        : "trimmedmean",
+        "cwtm_beta_count_oneside" : 1,
+        "1_approch"      : "median"
+    },
+
+    {
+        "defense_method" : "GeoMedianRFAΞByzantine",
+        "stability_nu"   : 1e-6,
+        "budget_iter_r"  : 3
+    },
+
+    {
+        "defense_method" : "HuberLossWeiszfeldΞByzantine",
+        "stability_nu"      : 1e-6,
+        "max_iter_r"        : 100,
+        "tolerance_iter_tau": 0.001,
+        "huberloss_thresh_t": 0.02
+
+    },
+
+    {
+        "defense_method" : "ClippingΞByzantine",
+        "clip_radius"  : 100,
+        "clip_iters"   : 3
+    },
+
+    {
+        "defense_method" : "RandomBucketingΞByzantine",
+        "clip_radius"    : 100,
+        "clip_iters"     : 3,
+        "bucket_size_s"  : 2
+    },
+
+
+    {
+        "defense_method" : "SequentialBucketingΞByzantine",
+        "clip_radius"    : 100,
+        "clip_iters"     : 1,
+        "bucket_size_s"  : 2
+    },
+
+    {
+        "defense_method" : "FLDetectorΞByzantine",
+        "history_window" : 10,
+        "aggregator_method" : "fedavg"
+    },
+
+    {
+        "defense_method"    : "HuberLossWeiszfeldΞByzantine",
+        "stability_nu"      : 1e-6,
+        "max_iter_r"        : 100,
+        "tolerance_iter_tau": 0.001,
+        "huberloss_thresh_t": 0.02
+    },
+
+    {
+        "defense_method" : "TiesMergeΞByzantine",
+        "tm_beta": 0.9
+    },
+
+    {
+        "defense_method" : "FedRiseV2ΞByzantine",
+        "tm_gamma"       : 0.9,
+        "moment_beta"    : 0.5
+    }
+
+
+]
+
+
+}
